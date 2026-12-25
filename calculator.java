@@ -9,7 +9,7 @@ public class calculator{
 		System.out.println("enter your math mark");
 		int math=sc.nextInt();
 		int totalmark=science+math;
-		if (totalmark>=80) {
+		if (totalmark>=70) {
 		    System.out.println(name+",you are pass! your total mark: "+totalmark);
 		}
 		else if (totalmark >=50) {
